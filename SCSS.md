@@ -1,0 +1,14 @@
+## Basics
+* [The MDN full reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference).  
+Some remarks:  
+    * Child vs Descendant: children are direct descendants (like in graph theory). Children are selected with `>` while any descendant with ` `.
+    * Selecting an element based on 2 (or more) classes, attr etc: `.hello.world { }` for a `<div class="hello world"/>`.
+    * CSS3: ':hover' is a pseudo-class vs '::after' which is a pseudo-element. Pseudo-classes can be used for state (active, checked etc), to react to user actions (hover, focus etc), to access directly elements of lists (first-of.., nth-of etc.) or validate stuff (). Some useful pseudo-elements are first-letter, first-line and selection (can't find a good use case for after or before...)
+    * Shorthand vs longhand: [explicit is better than implicit](https://www.python.org/dev/peps/pep-0020/). Longhand can be even [more "performant"](https://www.impressivewebs.com/longhand-padding-margins/). Some good candidates for shorthand however (especially if you need to set more than 1 settings) are the ones listed [here](https://devrix.com/tutorial/css-shorthand-vs-longhand-properties/).  
+        * Note: the shorthand order in box-related properties (e.g. `padding` and `margin`) is clockwise, while in grid-related ones (e.g. `grid-area`, `grid-template`) it's counter-clockwise.
+
+## CSS Grid
+* [CSS-tricks guide](https://css-tricks.com/snippets/css/complete-guide-grid/)
+* [Grid garden game](http://cssgridgarden.com/): not a complete reference but OK for a start
+* [Rachel Andrew's grid by example](https://gridbyexample.com/): 
+
