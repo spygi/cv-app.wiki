@@ -10,7 +10,14 @@ Some remarks:
     * NB: the shorthand order in box-related properties (e.g. `padding` and `margin`) is clockwise, while in grid-related ones (e.g. `grid-area`, `grid-template`) it's counter-clockwise.
 
 ## CSS Grid
+For 2 dimensional designs, works well with Flex (they even share `align|justify-content|items`). 
+* Notes: 
+   * Explicit vs implicit grids: when you don't specify all properties the auto-placement algorithm kicks in. [For example](https://codepen.io/anon/pen/LzYVrw): 
+       * no grid-template-rows is specified yet content and footer go in new rows.
+       * even in the columns which are specified new columns need to be created for sidebar.
+   The auto-placement algo is controlled via `grid-auto-flow`.
+   * Naming of lines: start from 1 or you can specify (multiple) names with `[aname]`
 * [CSS-tricks guide](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [Grid garden game](http://cssgridgarden.com/): not a complete reference but OK for a start
-* [Rachel Andrew's grid by example](https://gridbyexample.com/): 
+* [Rachel Andrew's grid by example](https://gridbyexample.com/) and [cheatsheet for box alignment grid-flexbox](https://rachelandrew.co.uk/css/cheatsheets/box-alignment)
 
