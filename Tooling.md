@@ -1,6 +1,7 @@
 ## Build tool with npm
 * Install deps: `npm install`
 * Develop: `npm dev`
+* Start web app: `npm start`
 * [Intro](https://medium.com/javascript-training/introduction-to-using-npm-as-a-build-tool-b41076f488b0)
     * [Scripts for Sass compilation](https://github.com/hellobrian/sass-recipes/tree/master/node-sass)
 * [npm scripts lifecycle](https://docs.npmjs.com/misc/scripts)
