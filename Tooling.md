@@ -1,10 +1,10 @@
-## Dependency management
-* npm `npm install`
-* [npm scripts](https://docs.npmjs.com/misc/scripts)
+## Build tool with npm
+* Install deps: `npm install`
+* Develop: `npm dev`
+* [Intro](https://medium.com/javascript-training/introduction-to-using-npm-as-a-build-tool-b41076f488b0)
+    * [Scripts for Sass compilation](https://github.com/hellobrian/sass-recipes/tree/master/node-sass)
+* [npm scripts lifecycle](https://docs.npmjs.com/misc/scripts)
 * ~~Dependencies with Bower: Bower is in hiatus and adds a layer in the build process for no apparent reason.~~
-
-## Develop
-`npm dev`
 
 ## CI/CD
 * Travis: [getting started](https://docs.travis-ci.com/user/getting-started/) and then check the specific language you use (e.g. [Javascript](https://docs.travis-ci.com/user/languages/javascript-with-nodejs)).
