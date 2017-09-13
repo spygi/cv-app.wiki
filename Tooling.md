@@ -1,5 +1,6 @@
 ## Dependency management
 * npm `npm install`
+* [npm scripts](https://docs.npmjs.com/misc/scripts)
 * ~~Dependencies with Bower: Bower is in hiatus and adds a layer in the build process for no apparent reason.~~
 
 ## Develop
