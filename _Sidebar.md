@@ -1,1 +1,0 @@
-+ [(S)CSS](https://github.com/spygi/cv-app/wiki/SCSS)
