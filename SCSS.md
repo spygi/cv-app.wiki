@@ -1,5 +1,5 @@
 ## Basics
-* [The MDN full reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference).  
+* [MDN full reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference).  
 Some remarks:  
     * Child vs Descendant: children are direct descendants (like in graph theory). Children are selected with `>` while any descendant with ` `.
     * Selecting an element based on 2 (or more) classes, attr etc: `.hello.world { }` for a `<div class="hello world"/>`.
@@ -20,4 +20,9 @@ For 2 dimensional designs, works well with Flex (they even share `align|justify-
 * [CSS-tricks guide](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [Grid garden game](http://cssgridgarden.com/): not a complete reference but OK for a start
 * [Rachel Andrew's grid by example](https://gridbyexample.com/) and [cheatsheet for box alignment grid-flexbox](https://rachelandrew.co.uk/css/cheatsheets/box-alignment)
+
+## Flexbox
+* http://flexboxfroggy.com/
+* https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
 
